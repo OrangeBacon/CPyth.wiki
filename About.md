@@ -1,1 +1,0 @@
-The CPyth online IDE is a project designed for coding in several different languages.  It is designed to be a complete environment for everything, including writing code, managing file systems, saving projects and running code.  It is currently in development with only some of the features implemented.
