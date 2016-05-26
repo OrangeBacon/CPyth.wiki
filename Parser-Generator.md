@@ -11,23 +11,23 @@
 ```javascript
 /* language definition  (ldef) */
 {
-  type:'lang-def',
-  name:'CPyth',
-  delim: {
-    codeStart:'{',
-    codeEnd:'}',
-    argStart:'[',
-    argEnd:']'
+  "type":"lang-def",
+  "name":"CPyth",
+  "delim": {
+    "codeStart":'{',
+    "codeEnd":'}',
+    "argStart":'[',
+    "argEnd":']'
   }
 }
 ```
 ```javascript
 /* primitive (ptable) */
 {
-  type:'prim',
-  name:'log',
-  args: 1,
-  func: function(a){
+  "type":'prim',
+  "name":'log',
+  "args": "1",
+  "func": function(a){
     console.log(a);
   }
 }
