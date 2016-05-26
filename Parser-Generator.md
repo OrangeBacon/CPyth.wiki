@@ -37,7 +37,7 @@
 {
   type:'prim-table',
   name:'error',
-  content:{
+  content:[
     {
       type:'prim',
       name:'error',
@@ -54,6 +54,6 @@
         console.warn(a);
       }
     }
-  }
+  ]
 }
 ```
